@@ -1,0 +1,11 @@
+Ticket number: NMG-0047
+Affected user: Jane Cooper (jcooper@NMG.com)
+Issue reported: Unable to access HR shared resources. Desktop policies and mapped drives differ from teammates.
+Root cause: Jane was in the Operations OU and Operations Security Group. 
+	    Needed to get switched to HR OU and HR Security group for right access.
+Fix applied: Updated Jane into the HR OU and removed the Operations-Users security group and 
+             added the HR-users security group to her account.
+Verification: Fix worked as I double-checked that she was in those correct groups.
+	      she was able to gain access to the HR shared resources. Didn't get the "Access denied" error message anymore.
+Date resolved: 10/25/2026 
+Resolved by: Sokiri Monokajo
