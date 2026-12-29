@@ -4,7 +4,7 @@
 A fictional company named NMG (Northstar Medical Group) has an Active Directory Environment managed by an MSP (Managed Service Provider) ran IT operations to keep track of user access. It became disorganized by the way how it was managed as more users kept growing. Due to lack of structure after each change for the end user, doesn’t get documented properly, which increases risks for HIPPA compliance which will cost the company serious fines if it doesn’t meet infrastructure standards.
 
 ## Solution Overview
-The solution contains building out a basic employee onboarding pipeline in Active Directory. I also created different OUs (Organization Units) for each department that NMG has and included their respective security groups for each OUs which are implemented by RBAC (Role Based Access Control). I provisioned 15 user accounts to be added to the department which they're also tied to their attribute standards (Eg: Display Name “Mark Green”, SAMAccountName “mgreen” and UserPrincipalName “mgreen@NMG.com”) and role access using The Principle of Least Privilege. I also simulated a mock ticket where a user was provisioned incorrect user access tied to their role.
+The solution contains building out a basic employee onboarding pipeline in Active Directory. I also created different OUs (Organization Units) for each department that NMG has and included their respective security groups for each OUs which are implemented by RBAC (Role Based Access Control). I provisioned 15 user accounts to be added to the department which they're also tied to their attribute standards and role access using The Principle of Least Privilege. I also simulated a mock ticket where a user was provisioned incorrect user access tied to their role.
 
 
 ## Video Walkthrough
