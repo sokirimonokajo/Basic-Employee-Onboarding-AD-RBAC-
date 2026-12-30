@@ -8,7 +8,7 @@ The solution contains building out a basic employee onboarding pipeline in Activ
 
 
 ## Video Walkthrough
-[Add your video walkthrough link placeholder here. You will record this tomorrow and update this link so visitors can see a live demonstration of your lab environment.]
+Video Link coming soon
 
 ## Tools Used
 * Windows Server
